@@ -58,7 +58,9 @@ Turn off old apache
     /etc/init.d/httpd stop
 
 Disable automatic httpd start
+    
     chkconfig httpd off 345
 
 Enable httpd24-httpd
+
     chkconfig httpd24-httpd on 345
