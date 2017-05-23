@@ -1,3 +1,7 @@
+Redhat documentation for SCL is available
+
+https://access.redhat.com/documentation/en-US/Red_Hat_Developer_Toolset/1/html-single/Software_Collections_Guide/#sect-Enabling_Support_for_Software_Collections
+
 Add the software repository
 
 Log into rhn.usask.ca and add the Redhat software collection repository
