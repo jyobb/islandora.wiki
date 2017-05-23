@@ -37,24 +37,24 @@ cd /opt/rh/httpd24/root/etc/httpd/conf/httpd.conf adding
     SetEnvIfNoCase User-Agent "DotBot" bad_user
 
     Options Indexes
-FollowSymLinks                                                                                                        
+    FollowSymLinks                                                                                                        
     AllowOverride none                                                                                                            
     Require all granted
     </Directory>
 
-ProxyRequests Off
-
-ProxyPreserveHost On
-<Proxy *>
+    ProxyRequests Off
+    ProxyPreserveHost On
+    <Proxy *>
        AddDefaultCharset off
        Order deny,allow
        Allow from all
-</Proxy>
-ProxyPass /adore-djatoka http://yourserver.com:8080/adore-djatoka
-ProxyPassReverse /adore-djatoka http://yourserver.com:8080/adore-djatoka
+    </Proxy>
+    ProxyPass /adore-djatoka http://yourserver.com:8080/adore-djatoka
+    ProxyPassReverse /adore-djatoka http://yourserver.com:8080/adore-djatoka
 
  
 Turn off old apache
+    
     /etc/init.d/httpd stop
 
 Disable automatic httpd start
