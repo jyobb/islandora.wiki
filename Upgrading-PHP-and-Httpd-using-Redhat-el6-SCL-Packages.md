@@ -65,6 +65,10 @@ Disable automatic httpd start
     
     chkconfig httpd off 345
 
+Copy drupal to new apache directory
+
+    cp /var/www/html/drupal /opt/rh/httpd24/root/var/www/html/
+
 Enable httpd24-httpd
 
     chkconfig httpd24-httpd on 345
