@@ -17,7 +17,7 @@ Edit php settings to allow larger file transfers
 /etc/opt/rh/rh-php56/php.ini
 
     post_max_size = 2048M
-    post_max_size = 2048M
+    upload_max_file_size = 2048M
     memory_limit = 2048M
 
 Edit httpd24-httpd settings we block some bots to reduce server load
